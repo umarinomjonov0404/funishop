@@ -1,0 +1,91 @@
+.store{
+    padding: 50px 0px;
+
+    &__content{
+        display: flex;
+        align-items: center;
+        gap: 70px;
+
+        @media (max-width: 768px){
+            flex-direction: column;
+        }
+
+        &__el{
+            min-width: 300px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 48px;
+
+            @media (max-width: 768px){
+                display: flex;
+                flex-direction: unset;
+                justify-content: center;
+            }
+
+            .title{
+                max-width: 200px;
+                @include content($black, 600);
+
+                @media (max-width: 768px){
+                    max-width: 150px;
+                }
+            }
+
+            .text{
+                margin-top: 40px;
+                max-width: 300px;
+                @include text($black, 400);
+
+                @media (max-width: 768px){
+                    max-width: 230px;
+                    transform: translateY(-20px);
+                }
+            }
+
+            .link{
+
+                @media (max-width: 768px){
+                    display: none;
+                }
+
+                span{
+                    margin-left: 10px;
+                    font-size: 18px;
+                }
+                text-decoration: underline;
+                @include text($black, 500)
+            }
+        }
+
+        .swiper{
+            min-width: 300px;
+            flex: 3;
+
+            @media (max-width: 768px){
+                width: 100%;
+            }
+
+            &-slide{
+                min-width: 260px;
+                flex: 1;
+                position: relative;
+
+                .swiper__slide__img{
+                    width: 265px;
+                    height: 400;
+                    border-radius: 5px;
+                }
+
+                .swiper__slide__text{
+                    position: absolute;
+                    left: 110px;
+                    bottom: 20px;
+                    font-size: 28px;
+                    font-weight: 600;
+                    color: $white;
+                }
+            }
+        }
+    }
+}

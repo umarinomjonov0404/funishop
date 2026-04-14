@@ -1,0 +1,96 @@
+.create{
+    padding: 100px 0px;
+    margin-top: 100px;
+
+    @media (max-width: 991px){
+        margin-top: 0px;
+        padding: 0px;
+    }
+
+    @media (max-width: 1199px){
+        margin-top: 150px;
+    }
+
+    &__content{
+        display: flex;
+        align-items: center;
+        gap: 70px;
+        
+        
+        @media (max-width: 1399px){
+            gap: 160px;
+        }
+
+        @media (max-width: 1199px){
+            flex-direction: column;
+            flex-direction: column-reverse;
+            gap: 50px;
+        }
+
+        &__img{
+            min-width: 300px;
+            flex: 1;
+
+            .img{
+                width: 600px;
+                height: 500px;
+                border-radius: 7px;
+
+                @media (max-width: 768px){
+                    width: 500px;
+                    height: 400px;
+                }
+            }
+        }
+
+        &__el{
+            min-width: 300px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+
+            .title{
+                text-transform: capitalize;
+                max-width: 500px;
+                @include content($black, 600)
+            }
+
+            .text{
+                @include card_text($black, 400)
+            }
+
+            .list{
+                display: flex;
+                gap: 10px;
+
+                .icon{
+                    font-size: 18px;
+                    background-color: #23262F;
+                    padding: 5px;
+                    border-radius: 50%;
+                    color: $white;
+                    width: 25px;
+                    height: 25px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                }
+
+                &__item{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    &__bold{
+                        @include card_text($black, 600)
+                    }
+
+                    &__text{
+                        @include text($black, 400)
+                    }
+                }
+            }
+        }
+    }
+}

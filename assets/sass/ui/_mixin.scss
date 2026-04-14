@@ -1,0 +1,70 @@
+@mixin title($color, $weight) {
+    font-size: 64px;
+    color: $color;
+    font-weight: $weight;
+
+    @media (max-width: 991px) {
+        font-size: 54px;
+    }
+
+    @media (max-width: 768px) {
+        font-size: 44px;
+    }
+
+    @media (max-width: 575px) {
+        font-size: 34px;
+    }
+}
+
+@mixin content($color, $weight) {
+    font-size: 40px;
+    font-weight: $weight;
+    color: $color;
+
+    @media (max-width: 768px) {
+        font-size: 28px;
+    }
+
+    @media (max-width: 575px){
+        font-size: 24px;
+    }
+}
+
+@mixin card_text($color, $weight) {
+    font-size: 20px;
+    font-weight: $weight;
+    color: $color;
+
+    @media (max-width: 575px) {
+        font-size: 16px;
+    }
+}
+
+@mixin text($color, $weight) {
+    font-size: 16px;
+    font-weight: $weight;
+    color: $color;
+
+    @media (max-width: 575px) {
+        font-size: 16px;
+    }
+}
+
+@mixin btn($width, $height, $color, $bgColor, $borderColor, $padding, $radius) {
+    width: $width;
+    height: $height;
+    @include text($color, 500);
+    background-color: $bgColor;
+    padding: $padding;
+    border: 2px solid $borderColor;
+    border-radius: $radius;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: $tr;
+
+    &:hover {
+        background-color: $color;
+        color: $bgColor;
+    }
+}
